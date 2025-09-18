@@ -1,0 +1,10 @@
+# Arquivos de cache e compilados do Python
+__pycache__/
+*.pyc
+
+# Arquivos de ambiente virtual do Python (boa prática para o futuro)
+venv/
+.venv/
+
+# Arquivos de configuração do editor VS Code
+.vscode/
